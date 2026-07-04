@@ -1,0 +1,257 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff9ec4,#ffd6e7,#ffeef7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff4081;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    margin-bottom:25px;
+}
+
+button{
+    background:#ff4081;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+#letter{
+    margin-top:25px;
+    line-height:1.8;
+    color:#444;
+    animation:fade 1s;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+#welcome{
+    text-align:center;
+}
+
+#main{
+    display:none;
+}
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    top:0;
+    left:0;
+    pointer-events:none;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    font-size:30px;
+    animation:float 8s linear infinite;
+}
+
+.hearts span:nth-child(1){
+    left:10%;
+    animation-delay:0s;
+}
+
+.hearts span:nth-child(2){
+    left:30%;
+    animation-delay:2s;
+}
+
+.hearts span:nth-child(3){
+    left:50%;
+    animation-delay:4s;
+}
+
+.hearts span:nth-child(4){
+    left:70%;
+    animation-delay:1s;
+}
+
+.hearts span:nth-child(5){
+    left:90%;
+    animation-delay:3s;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+.memory{
+    background:white;
+    margin:15px 0;
+    padding:18px;
+    border-radius:15px;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.hidden-text{
+    display:none;
+    margin-top:10px;
+    color:#555;
+}
+#reasonBox{
+    margin:20px auto;
+    padding:20px;
+    background:#fff8fc;
+    border-radius:15px;
+    min-height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+#reasonText{
+    font-size:18px;
+    color:#444;
+}
+.quotes{
+    margin-top:40px;
+}
+
+.quotes h2{
+    color:#ff4081;
+    margin-bottom:20px;
+}
+
+.quote{
+    background:#fff8fc;
+    padding:18px;
+    margin:15px 0;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.12);
+    transition:0.3s;
+}
+
+.quote:hover{
+    transform:scale(1.02);
+}
+
+.quote p{
+    font-style:italic;
+    color:#555;
+    font-size:18px;
+    text-align:center;
+}
+
+.ending{
+    margin-top:25px;
+    text-align:center;
+    color:#ff4081;
+    font-weight:bold;
+    line-height:1.6;
+}
+.special{
+    margin-top:40px;
+}
+
+.special h2{
+    color:#ff4081;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#fff8fc;
+    padding:18px;
+    margin:15px 0;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:0.3s;
+    font-size:17px;
+    color:#555;
+}
+
+.card:hover{
+    transform:scale(1.02);
+}
+.final-surprise{
+    margin-top:60px;
+    text-align:center;
+}
+
+#surpriseMessage{
+    margin-top:25px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    animation:fade 1.5s;
+}
+.ps{
+    color:#666;
+    font-size:17px;
+    line-height:1.8;
+    margin:15px 0;
+}
+
+.last-line{
+    color:#ff4081;
+    margin-top:25px;
+    font-size:28px;
+    animation:fade 2s;
+}
+
+.signature{
+    margin-top:30px;
+    font-style:italic;
+    color:#888;
+    font-size:18px;
+}
